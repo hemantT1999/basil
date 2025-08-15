@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Basil</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Modern navigation header -->
+    <header class="navbar">
+      <div class="nav-container">
+        <div class="brand-logo">
+          <span class="logo-text">basil</span>
+          <div class="logo-accent"></div>
+        </div>
+        <nav class="nav-menu">
+          <a href="index.html" class="nav-link">HOME</a>
+          <a href="about.html" class="nav-link">ABOUT</a>
+          <a href="contact.html" class="nav-link active">CONTACT</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="cart-btn" id="cart-toggle">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-count" id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Contact hero section -->
+    <section class="page-hero">
+      <div class="hero-bg"></div>
+      <div class="container">
+        <h1 class="page-title">Get In Touch</h1>
+        <p class="page-subtitle">
+          We'd love to hear from you and help make lunch time magical
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact form and info section -->
+    <section class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h2>Let's Connect</h2>
+            <p>
+              Have questions about our products? Need help with an order? Or
+              just want to share how Basil has made lunch time better for your
+              family? We're here to help!
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method">
+                <div class="method-icon">📧</div>
+                <div class="method-info">
+                  <h3>Email Us</h3>
+                  <p>hemant@basil.example</p>
+                  <span>We respond within 24 hours</span>
+                </div>
+              </div>
+              <div class="contact-method">
+                <div class="method-icon">📞</div>
+                <div class="method-info">
+                  <h3>Call Us</h3>
+                  <p>8975675094</p>
+                  <span>Mon-Fri, 9AM-6PM EST</span>
+                </div>
+              </div>
+              <div class="contact-method">
+                <div class="method-icon">💬</div>
+                <div class="method-info">
+                  <h3>Live Chat</h3>
+                  <p>Available on our website</p>
+                  <span>Instant support during business hours</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-container">
+            <form class="contact-form" id="contact-form">
+              <h3>Send us a message</h3>
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject" required>
+                  <option value="">Choose a topic</option>
+                  <option value="product">Product Question</option>
+                  <option value="order">Order Support</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ section -->
+    <section class="faq-section">
+      <div class="container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h3>Are Basil lunch boxes dishwasher safe?</h3>
+            <p>
+              Yes! All our lunch boxes are dishwasher safe on the top rack. We
+              recommend hand washing for longer product life.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>What age range are your products suitable for?</h3>
+            <p>
+              Our lunch boxes are designed for children ages 3-12, with
+              different sizes available for different age groups.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Do you offer international shipping?</h3>
+            <p>
+              Yes, we ship to over 15 countries worldwide. Shipping costs and
+              times vary by location.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>What's your return policy?</h3>
+            <p>
+              We offer a 30-day return policy for unused items in original
+              packaging. Customer satisfaction is our priority!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enhanced footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <div class="brand-logo">
+              <span class="logo-text">basil</span>
+              <div class="logo-accent"></div>
+            </div>
+            <p>Making lunch time magical for kids everywhere</p>
+          </div>
+          <div class="footer-links">
+            <div class="link-group">
+              <h4>Quick Links</h4>
+              <a href="index.html">Home</a>
+              <a href="about.html">About</a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Basil. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

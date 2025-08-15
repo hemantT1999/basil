@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basil — Lively Lunchboxes</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Enhanced modern navigation with better styling -->
+    <header class="navbar">
+      <div class="nav-container">
+        <div class="brand-logo">
+          <span class="logo-text">basil</span>
+          <div class="logo-accent"></div>
+        </div>
+        <nav class="nav-menu">
+          <a href="index.html" class="nav-link active">HOME</a>
+          <a href="about.html" class="nav-link">ABOUT</a>
+          <a href="contact.html" class="nav-link">CONTACT</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="cart-btn" id="cart-toggle">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-count" id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Dynamic hero section with enhanced video styling and animations -->
+    <section class="hero-section">
+      <div class="hero-bg-animation"></div>
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">LIVELY</h1>
+
+          <!-- Enhanced video container with dynamic effects -->
+          <div class="video-container">
+            <div class="video-frame">
+              <video
+                id="hero-video"
+                class="hero-video"
+                autoplay
+                muted
+                loop
+                playsinline
+              >
+                <source src="5088134-hd_1920_1080_25fps.mp4" type="video/mp4" />
+              </video>
+              <img
+                id="hero-fallback"
+                src="joyful-child-lunchbox.png"
+                alt="Happy child with lunch box"
+                class="video-fallback"
+              />
+              <div class="video-overlay">
+                <div class="play-button" id="play-btn">▶</div>
+              </div>
+            </div>
+            <div class="video-glow"></div>
+          </div>
+
+          <div class="hero-badge">Born to Dazzle</div>
+          <h2 class="hero-subtitle">The Coolest Lunch Ever.</h2>
+          <p class="hero-tagline">FOR BIG DREAMERS IN SMALL SHOES</p>
+
+          <div class="hero-buttons">
+            <button class="btn-primary" data-filter="new">New Arrivals</button>
+            <button class="btn-primary" data-filter="bestseller">
+              Bestsellers
+            </button>
+            <button class="btn-primary" data-filter="limited">
+              Limited Edition
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="hero-decoration"></div>
+    </section>
+
+    <!-- Enhanced products section with better animations -->
+    <section class="products-section">
+      <div class="container">
+        <h2 class="section-title">Featured Products</h2>
+        <div id="products-grid" class="products-grid"></div>
+      </div>
+    </section>
+
+    <!-- Enhanced reviews section -->
+    <section class="reviews-section">
+      <div class="container">
+        <h2 class="section-title">
+          Loved by Little Hands, Approved by Big Hearts
+        </h2>
+        <p class="section-subtitle">FROM PARENTS & THEIR MINIONS</p>
+        <div id="reviews-grid" class="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- Enhanced cart sidebar -->
+    <div id="cart-backdrop" class="cart-backdrop"></div>
+    <aside id="cart" class="cart">
+      <div class="cart-header">
+        <h3>Shopping Cart (<span id="cart-count-2">0</span>)</h3>
+        <button id="cart-close" class="close-btn">✕</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total">Total: ₹<span id="cart-total">0</span></div>
+        <button id="checkout-btn" class="btn-checkout">Checkout</button>
+      </div>
+    </aside>
+
+    <!-- Enhanced footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <div class="brand-logo">
+              <span class="logo-text">basil</span>
+              <div class="logo-accent"></div>
+            </div>
+            <p>Making lunch time magical for kids everywhere</p>
+          </div>
+          <div class="footer-links">
+            <div class="link-group">
+              <h4>Quick Links</h4>
+              <a href="index.html">Home</a>
+              <a href="about.html">About</a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Basil. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
